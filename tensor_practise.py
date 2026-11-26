@@ -8,9 +8,9 @@ A =  A.to("cuda")
 
 B = torch.tensor(
     [[1, 2], [3, 4], [5, 6]],
-    dtype=torch.float32
-)
-B= B.to("cuda")
+    dtype=torch.float32,
+    device="cuda"
+)   
 
 print(A.dtype)
 print(B.dtype)
